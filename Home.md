@@ -4,4 +4,4 @@ needed temp data
 https://www.dropbox.com/s/i0aeatoekoyus7l/data.zip?dl=0 
 
 trained model
-https://www.dropbox.com/sh/zb9bna7ifsdl0b2/AABxgNjvGgY1ra2iCnEtX1Jza?dl=0
+https://www.dropbox.com/s/wdd1hlexrnbv7xt/TrainedFRModel.1.pt?dl=0
